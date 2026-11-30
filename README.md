@@ -19,7 +19,7 @@ Astro Oracles adalah platform web modern yang menghadirkan pengalaman astrologi 
 
 > "Temukan takdir Anda di dunia astrologi dengan panduan yang personal dan akurat."
 
-![Astro Oracles Preview](blob:https://gemini.google.com/13a7a471-e3e2-4207-857f-2f8add218c53)
+![Astro Oracles Preview](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyCJjAIqmnzqPkalahtSuMd7nEUvidlK6ng8wsYijuJK1XashOTHjM8dc&s=10)
 
 ## ✨ Fitur
 
